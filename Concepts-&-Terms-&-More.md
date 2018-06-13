@@ -24,7 +24,7 @@ _Concepts_ and _Terms_ are defined by:
 
 The next section show an example of defining _concepts_ and _terms_.
 
-## The _global_ concepts and terms 
+## The __global__ concepts and terms 
 
 In this project, we use the following _concepts_: (uwa = use without ambiguity)
 
