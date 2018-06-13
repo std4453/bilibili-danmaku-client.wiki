@@ -46,6 +46,14 @@ In this project, we use the following _concepts_: (uwa = use without ambiguity)
 
 In this project, we do not define global terms.
 
+## Ambiguity resolution
+
+When resolving the correct _concept_ and _term_ on ambiguous cases, do:
+
+- Favour _concepts_ and _terms_ defined in the same file.
+- Let __Alias Index__ be the index of the required _concept_ or _term_ in the array of aliases of all possible candidates, Favour candidates with the smaller __Alias Index__.
+- UYHiP! Using your head is permitted!
+
 ## Casing
 
 Our decision on how to deal with casing in code and documentation is as follows:
