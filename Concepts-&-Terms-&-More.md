@@ -69,6 +69,8 @@ Our decision on how to deal with casing in code and documentation is as follows:
   - When using _abbreviations_ and _terms_, keep them as-is, like `return the URL`.
     - Add necessary prefixes and postfixes in lowercase with a hypen, like `pre-SECTOR` and `HEADER-ish`.
     - Add the plural `s` in lowercase, like `HEADERs`.
+  - Uppercase first word of lever-2+ titles.
+  - Uppercase all words of level-1 titles & Wiki page title.
 
 ## Styling
 
