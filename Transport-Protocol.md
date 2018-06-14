@@ -42,13 +42,11 @@ Methods are listed seperately.
 ```
     class Connection {
         url: String,
-        type: String,
         state: String,
     }
 ```
 
 - property `url`: The URL representing the __Server__ that this `Connection` connects to. Read-only.
-- property `type`L
 - property `state`: The string representing the state of this `Connection`. Read-only. See [lifecycle](#lifecycle).
 
 ### `Connection.close()`
