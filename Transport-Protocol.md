@@ -158,7 +158,7 @@ If the _debundling_ process throws an error, the __Section Layer__ throws the er
 
 ## Data Layer
 
-This document only describes the __Data Layer__ on the client side.
+This section only describes the __Data Layer__ on the client side.
 
 The __Data Layer__ introduces 5 types of __SECTIONs__.
 
