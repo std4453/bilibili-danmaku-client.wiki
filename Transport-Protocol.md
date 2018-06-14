@@ -72,7 +72,7 @@ If `Connection` is in __Opened State__, send given `data` to the other side of t
     function Connection.on(event: String, callback: Function): void
 ```
 
-Add `callback` as listener to `event`. Recommended to call this right after `open()`. Listeners will be called on order of `on()`, if the former listener throws an error, behavior is undefined. For event definitions see [events](#events);
+Add `callback` as listener to `event`. Recommended to call this right after `open()`. Listeners will be called on order of `on()`, if the former listener throws an error, behavior is undefined. For event definitions see [events](#events).
 
 ## Lifecycle
 
