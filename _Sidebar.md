@@ -1,6 +1,6 @@
-- [Home](/Home)
-- [Concepts & Terms & More](/Concepts-&-Terms-&-More)
+- [Home](Home)
+- [Concepts & Terms & More](Concepts-&-Terms-&-More)
 - Protocols
-  - [Transport Protocol](/Transport-Protocol)
-  - [Application Protocol](/Application-Protocol)
+  - [Transport Protocol](Transport-Protocol)
+  - [Application Protocol](Application-Protocol)
 - API Documentation

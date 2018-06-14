@@ -40,7 +40,7 @@ Opens the conection.
     function Connection.close(): void
 ```
 
-Same as [`Connection.close()` of the __Transport Procotol__](/Transport-Protocol#connectionclose).
+Same as [`Connection.close()` of the __Transport Procotol__](Transport-Protocol#connectionclose).
 
 ### `Connection.send()`
 
@@ -48,7 +48,7 @@ Same as [`Connection.close()` of the __Transport Procotol__](/Transport-Protocol
     function Connection.send(event: Event): void
 ```
 
-Call [`Connection.send()` of the __Transport Procotol__](/Transport-Protocol#connectionsend), with `event.toJson()`.
+Call [`Connection.send()` of the __Transport Procotol__](Transport-Protocol#connectionsend), with `event.toJson()`.
 - param `event`: The `Event` to send. Required.
 
 ### `Connection.on()`
@@ -77,11 +77,11 @@ Add `callback` as listener to `event`. Recommended to call this right after `ope
 
 Since the __Application Protocol__ is statless, it uses the `Connection.state` property only to hide details of the __Transport Protocol__ from __Clients__ and __Servers__.
 
-Therefore, the lifecycle of the __Application Protocol__ simply inherits [that of the __Transport Protocol__](/Transport-Protocol#lifecycle).
+Therefore, the lifecycle of the __Application Protocol__ simply inherits [that of the __Transport Protocol__](Transport-Protocol#lifecycle).
 
 ## Events
 
-The __Application Protocol__ inherits [all the _lifecycle events_ of the __Transport Protocol__](/Transport-Protocol#events). (`open`, `close`, and `error`)
+The __Application Protocol__ inherits [all the _lifecycle events_ of the __Transport Protocol__](Transport-Protocol#events). (`open`, `close`, and `error`)
 
 Moreover, the __Application Protocol__ defines a `event` event, emitted when an `Event` is received from the connection counterpart. Applications can use `Event.name` to distinguish  different types of events.
 

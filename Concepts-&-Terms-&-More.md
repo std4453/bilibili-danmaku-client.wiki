@@ -40,8 +40,8 @@ In this project, we use the following _concepts_: (uwa = use without ambiguity)
 - __Bilibili Live Danmaku Interace__: Or __Danmaku Interface__, the technical interface provided for __Clients__ to support the __Danmaku Service__ and display __Danmakus__.
 - __Bilibili Live Danmaku Client__: Or __Danmaku Client__, or __Client__ (uwa), the program that uses the __Danmaku Interface__ to get and display __Danmakus__ from the __Server__.
 - __Bilibili Live Danmaku Server__: Or __Danmaku Server__, or __Server__ (uwa), the program / web server that sends __Danmakus__ to __Clients__.
-- [__Bilibili Live Danmaku Transport Protocol__](/Transport-Protocol): Or __Transport Protocol__, the protocol that both the __Client__ and the __Server__ uses to transfer JSON. It describes the whole process of connecting, encoding, decoding, sending heartbeat, managing connection lifecycle, proxying, etc.. It only exposes the start / stop / send / receive methods and lifecycle events to both sides.
-- [__Bilibili Live Danmaku Application Protocol__](/Application-Protocol): Or __Application Protocol__, the protocol that both the __Client__ and the __Server__ uses to transfer __Application Events__. It describes how to convert each __Application Event__ to and from JSONs.
+- [__Bilibili Live Danmaku Transport Protocol__](Transport-Protocol): Or __Transport Protocol__, the protocol that both the __Client__ and the __Server__ uses to transfer JSON. It describes the whole process of connecting, encoding, decoding, sending heartbeat, managing connection lifecycle, proxying, etc.. It only exposes the start / stop / send / receive methods and lifecycle events to both sides.
+- [__Bilibili Live Danmaku Application Protocol__](Application-Protocol): Or __Application Protocol__, the protocol that both the __Client__ and the __Server__ uses to transfer __Application Events__. It describes how to convert each __Application Event__ to and from JSONs.
 - __Bilibili Live Danmaku Protocol__: Or __Procotol__ (uwa), the combination of __Transport Protocol__ and __Application Protocol__.
 
 In this project, we do not define global terms.

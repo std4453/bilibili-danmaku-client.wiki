@@ -6,4 +6,4 @@ This Wiki contains detailed information of the `bilibili-danmaku-client` package
 
 For a quick start, see [README.md](https://github.com/std4453/bilibili-danmaku-client).
 
-Before reading on, please read [this](/Concepts-&-Terms-&-More).
+Before reading on, please read [this](Concepts-&-Terms-&-More).
