@@ -12,7 +12,7 @@ The __Transport Protocol__ demands that applications provide an __Handshake JSON
 
 The Interface of the __Client__-side `Connection`.
 
-Note that this is not the documentation of the actual implementation in `bilibili-danmaku-client`. This section only describes the exposed interface of the __Transport Protocol__ to __Clients__ and __Servers__ in pseudocode. Also, the API might not 100% conform to this interface. For the API documentation, see [this page].
+Note that this is not the documentation of the actual implementation in `bilibili-danmaku-client`. This section only describes the exposed interface of the __Transport Protocol__ to __Clients__ and __Servers__ in pseudocode. Also, the implementation might not 100% conform to this interface. For the implementation documentation, see [the code](https://github.com/std4453/bilibili-danmaku-client/blob/master/src/transport/index.js).
 
 ### `open()`
 

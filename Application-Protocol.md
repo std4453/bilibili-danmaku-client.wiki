@@ -10,7 +10,7 @@ The stateless __Application Procotol__ build on a connection established with th
 
 The interface of the __Client__-side `Connection`.
 
-Note that this is not the documentation of the actual implementation in `bilibili-danmaku-client`. This section only describes the exposed interface of the __Application Protocol__ to __Clients__ and __Servers__ in pseudocode. Also, the API might not 100% conform to this interface. For the API documentation, see [this page].
+Note that this is not the documentation of the actual implementation in `bilibili-danmaku-client`. This section only describes the exposed interface of the __Application Protocol__ to __Clients__ and __Servers__ in pseudocode. Also, the implementation might not 100% conform to this interface. For the implementation documentation, see [the code](https://github.com/std4453/bilibili-danmaku-client/blob/master/src/application/index.js).
 
 ### `open()`
 
@@ -71,7 +71,7 @@ Add `callback` as listener to `event`. Recommended to call this right after `ope
 - property `name`: The name of this `Event`. Read-only.
 - method `toJson()`: Get the _JSON_ representation of the data of this `Event`, send through the __Transport Protocol__.
 
-`Event` is an abstract class and is often subclassed according to the actual event type. However, due to reason described [here](#why-another-page), `Event` subclasses are defined in [another Wiki page], with where the definitions are paired with their API documentation, so browsing will a lot easier there.
+`Event` is an abstract class and is often subclassed according to the actual event type. However, due to reason described [here](#why-another-page), `Event` subclasses are defined in [another Wiki page](Events), with where the definitions are paired with their API documentation, so browsing will a lot easier there.
 
 ## Lifecycle
 
@@ -120,7 +120,7 @@ On receiving an _JSON_, the __Application Protocol__ runs the following steps to
 
 If this process returned an `Event`, feed it to the application by emitting the `event` event. If this process thrown an error, log the error and ignore the _JSON_. The connection SHOULD not close on such an error.
 
-The __Events Registry__ is a map from event `cmd` values to subclasses of `Event`. Due to the reason described [here](#why-another-page), they are defined in [another Wiki page].
+The __Events Registry__ is a map from event `cmd` values to subclasses of `Event`. Due to the reason described [here](#why-another-page), they are defined in [another Wiki page](Events).
 
 ## Why another page
 
@@ -130,4 +130,4 @@ Actually, in [the protocol details](#the-protocol) we can see that a `protover` 
 
 And therefore, this Wiki page, named _Application Protocol_, should not contain those inconsistant information about the event types.
 
-And therefore they should be placed in [another Wiki page].
+And therefore they should be placed in [another Wiki page](Events).
