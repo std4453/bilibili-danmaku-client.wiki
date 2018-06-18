@@ -92,9 +92,9 @@ The states transfers as follows:
   - to __Opened State__: When the connection is successfully established. Emit event `open`.
 - From __Opened State__
   - to __Closing State__: When `Connection.close()` is called.
-  - to __Closed State__: When any of the layers closed or thrown an error automatically. Emit event 'close'. If an error was thrown, emit event `error` with the error thrown.
+  - to __Closed State__: When any of the layers closed or thrown an error automatically. Emit event `close`. If an error was thrown, emit event `error` with the error thrown.
 - From __Closing State__:
-  - to __Closed State__: When connection is successfully closed. Emit event 'close'.
+  - to __Closed State__: When connection is successfully closed. Emit event `close`.
 - End in __Closed State__.
 
 ## Connection Layer
