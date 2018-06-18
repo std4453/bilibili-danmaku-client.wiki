@@ -3,4 +3,6 @@
 - Protocols
   - [Transport Protocol](Transport-Protocol)
   - [Application Protocol](Application-Protocol)
+  - [Events](Events)
 - API Documentation
+  - [DanmakuClient](DanmakuClient)
